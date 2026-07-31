@@ -1,0 +1,15 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f4f4f4;
+}
+
+nav {
+    /* background-color: #6C757D; */
+    background-color: #D8E1E9;
+    font-size: 20px;
+}
