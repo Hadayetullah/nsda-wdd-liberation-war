@@ -8,8 +8,34 @@ body {
     background-color: #f4f4f4;
 }
 
+/* Navigation bar */
 nav {
     /* background-color: #6C757D; */
     background-color: #D8E1E9;
     font-size: 20px;
 }
+/* Navigation bar end */
+
+/* Home Hero Section */
+.home_hero {
+    width: 100%;
+}
+.home_hero .content {
+    width: 100%;
+    font-size: 18px;
+    text-align: justify;
+}
+.home_hero .content img {
+    float: right;
+    width: 50%;
+    margin: 0 0 10px 20px;
+}
+
+@media (max-width: 768px) {
+    .home_hero .content img {
+        float: none;
+        width: 100%;
+        margin: 0 0 10px 0;
+    }
+}
+/* Home Hero Section end */
