@@ -39,3 +39,17 @@ nav {
     }
 }
 /* Home Hero Section end */
+
+/* Documents section */
+.gallery_top p {
+    font-size: 18px;
+}
+
+section .btn {
+    background-color: #3C3C3C;
+    color: #fff;
+}
+.card img {
+    height: 296px;
+}
+/* Documents section end */
