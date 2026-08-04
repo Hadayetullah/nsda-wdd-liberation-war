@@ -16,6 +16,12 @@ nav {
 }
 /* Navigation bar end */
 
+/* Modal */
+.modal-body img {
+    width: 100%;
+}
+/* Modal end */
+
 /* Home Hero Section */
 .home_hero {
     width: 100%;
