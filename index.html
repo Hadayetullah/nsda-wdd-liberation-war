@@ -24,7 +24,7 @@
 
   <nav class="navbar navbar-expand-md">
     <div class="container-fluid">
-      <a class="navbar-brand" href="#">
+      <a class="navbar-brand" href="./index.html">
         <img src="./img/logo.png" alt="LOGO" width="120" height="80">
       </a>
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
@@ -34,19 +34,19 @@
       <div class="collapse navbar-collapse" id="navbarSupportedContent">
         <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
           <li class="nav-item">
-            <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+            <a class="nav-link active" aria-current="page" href="./index.html">Home</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="documents.html">Documents</a>
+            <a class="nav-link" href="./documents.html">Documents</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="interviews.html">Interviews</a>
+            <a class="nav-link" href="./interviews.html">Interviews</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="photographs.html">Photographs</a>
+            <a class="nav-link" href="./photographs.html">Photographs</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="contact.html">Contactus</a>
+            <a class="nav-link" href="./contact.html">Contactus</a>
           </li>
 
         </ul>
@@ -86,18 +86,31 @@
   <!-- Documents end -->
 
   <!-- Footer -->
-  <footer>
-    <div class="container">
+  <footer class="bg-dark text-light text-center">
+    <div class="container py-5">
       <div class="row py-5">
         <div class="col-md-4 col-sm-12 contact_info">
-          <h4>Contact Us</h4>
-          <p>123 Main Street, City, State 12345</p>
-          <p>Email: info@company.com</p>
-          <p>Phone: (123) 456-7890</p>
+          <a class="navbar-brand" href="./index.html">
+            <img src="./img/logo.png" alt="LOGO" width="120" height="60">
+          </a>
+          <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Commodi mollitia molestias id, quidem veniam error
+            ipsa debitis natus nostrum molestiae sequi aperiam consequatur similique nemo modi at consectetur dicta rerum
+            provident vel enim, cupiditate corporis nesciunt. Qui beatae nihil ea?</p>
         </div>
   
         <div class="col-md-4 col-sm-12">
-          <h4>Follow Us</h4>
+          <h1>Quick Links</h1>
+          <div class="quick_links">
+            <a href="./index.html">Home</a>
+            <a href="./documents.html">documents</a>
+            <a href="./interviews.html">interviews</a>
+            <a href="./photographs.html">photographs</a>
+            <a href="./contact.html">Contact</a>
+          </div>
+        </div>
+  
+        <div class="col-md-4 col-sm-12">
+          <h1>Follow Us</h1>
           <ul class="list-inline social-icons">
             <li class="list-inline-item"><a href="#"><i class="bi bi-facebook"></i></a></li>
             <li class="list-inline-item"><a href="#"><i class="bi bi-linkedin"></i></a></li>
@@ -105,26 +118,13 @@
           </ul>
         </div>
   
-        <div class="col-md-4 col-sm-12">
-          <h4>Quick Links</h4>
-          <ul class="list-group quick_links">
-            <li class="list-group-item"><a href="index.html">Home</a></li>
-            <li class="list-group-item"><a href="about.html">About</a></li>
-            <li class="list-group-item"><a href="service.html">Services</a></li>
-            <li class="list-group-item"><a href="portfolio.html">Portfolio</a></li>
-            <li class="list-group-item"><a href="contact.html">Contact</a></li>
-          </ul>
-        </div>
       </div>
-
+  
+      <p class="py-3" id="time"></p>
+  
       <hr class="mb-4">
-
-      <div class="row">
-        <div class="col-12 text-center">
-          <p>&copy; 2026 ABC Company. All rights reserved.</p>
-          <p id="time"></p>
-        </div>
-      </div>
+  
+      <p>&copy; 2026 Liberation War Archive. All rights reserved.</p>
     </div>
   </footer>
   <!-- Footer End -->

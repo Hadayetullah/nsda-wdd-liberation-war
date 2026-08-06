@@ -52,3 +52,7 @@ document.querySelectorAll(".document-details-btn").forEach(button => {
         showDocumentDetailsModal(index);
     })
 })
+
+
+// Function to update the current time in the footer
+document.getElementById("time").textContent = new Date();

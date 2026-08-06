@@ -59,3 +59,25 @@ section .btn {
     height: 296px;
 }
 /* Documents section end */
+
+
+/* Footer */
+footer {
+    font-size: 18px;
+}
+.quick_links {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+.quick_links a {
+    width: 100%;
+    text-decoration: none;
+    text-transform: capitalize;
+    color: #fff;
+}
+.social-icons a {
+    color: white;
+    font-size: 25px;
+}
+/* Footer end */
