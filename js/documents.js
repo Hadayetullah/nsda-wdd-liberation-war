@@ -3,9 +3,9 @@ import { documentsData } from "./data.js";
 
 // Function to render the documents data
 const currentPage = window.location.pathname.split("/").pop();
-const dataToDisplay = currentPage === "index.html" ? documentsData.slice(0, 3) : documentsData;
+const documentDataToDisplay = currentPage === "index.html" || currentPage === "" ? documentsData.slice(0, 3) : documentsData;
 const documentsDataContainer = document.getElementById("documentsDataContainer");
-documentsDataContainer.innerHTML = dataToDisplay.map((document, index) => 
+documentsDataContainer.innerHTML = documentDataToDisplay.map((document, index) => 
     `
     <div class="col-md-4 col-12">
         <div class="card w-100">
@@ -14,7 +14,7 @@ documentsDataContainer.innerHTML = dataToDisplay.map((document, index) =>
             <!-- <h5 class="card-title">Card title</h5> -->
             <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
             content.</p>
-            <button class="btn document-details-btn" data-index="${index}" data-bs-toggle="modal" data-bs-target="#exampleModal">See Details</button>
+            <button class="btn document-details-btn" data-index="${index}" data-bs-toggle="modal" data-bs-target="#documentModal">See Details</button>
         </div>
         </div>
     </div>
@@ -22,14 +22,13 @@ documentsDataContainer.innerHTML = dataToDisplay.map((document, index) =>
 ).join("");
 
 
-// Event listener for the "See Details" buttons
+// Event listener for the "See Details" buttons of the documents
 function showDocumentDetailsModal(index) {
-    const documentObject = dataToDisplay[index];
-    // console.log(documentObject);
+    const documentObject = documentDataToDisplay[index];
     document.getElementById("documentDetailModal").innerHTML = `
     <div class="modal-content">
       <div class="modal-header">
-        <h1 class="modal-title fs-5" id="exampleModalLabel">${documentObject.title}</h1>
+        <h1 class="modal-title fs-5" id="documentModalLabel">${documentObject.title}</h1>
         <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
       </div>
       <div class="modal-body">
@@ -40,7 +39,6 @@ function showDocumentDetailsModal(index) {
       </div>
       <div class="modal-footer">
         <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
-        <!-- <button type="button" class="btn btn-primary">Save changes</button> -->
       </div>
     </div>
     `;
@@ -52,7 +50,3 @@ document.querySelectorAll(".document-details-btn").forEach(button => {
         showDocumentDetailsModal(index);
     })
 })
-
-
-// Function to update the current time in the footer
-document.getElementById("time").textContent = new Date();
