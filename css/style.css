@@ -64,11 +64,22 @@ section .btn {
 }
 /* Home Documents section end */
 
+
 /* Home interviews section */
 .interview-details-btn {
     float: right;
 }
 /* Home interviews section end */
+
+
+/* Home photographs gallery */
+.download-btn {
+	width: 100%;
+	display: flex;
+	/* align-items: center; */
+	justify-content: center;
+}
+/* Home photographs gallery end */
 
 
 /* Footer */
