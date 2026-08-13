@@ -82,6 +82,19 @@ section .btn {
 /* Home photographs gallery end */
 
 
+/* Contact */
+.form_container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+.form_container form {
+    width: 100%;
+    max-width: 700px;
+}
+/* Contact end */
+
+
 /* Footer */
 footer {
     font-size: 18px;
